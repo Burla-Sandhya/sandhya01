@@ -1,0 +1,12 @@
+p{
+    border: 1px solid gray;
+    width: 20%;
+    padding: 20px; 
+    display:inline-block;
+    margin:20px;
+    border-radius: 20px;
+    text-align: justify;
+    color: cadetblue;
+    background: linear-gradient(45deg,red,black);
+    box-shadow: 0px 0px 10px black; /* three directions x,y,z*/
+ }

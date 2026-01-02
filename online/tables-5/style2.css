@@ -1,0 +1,25 @@
+table,th,td{
+    border: 1px solid black;
+    text-align: center;
+    }
+table{
+    border-collapse: collapse;
+    width: 100%;
+    margin: 50px auto;
+}
+th{
+    height: 50px;
+}
+td{
+    height: 40px;
+
+}
+tr:nth-child(odd){
+    background-color:gray;
+}
+tr:nth-child(even){
+    background-color: burlywood;
+}
+tr:hover{
+    background-color: cornflowerblue;
+}

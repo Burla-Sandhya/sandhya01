@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Example</title>
+    <style>
+        body{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .parent{
+            height: 100vh;
+            display: grid;
+            grid-template-rows: 10% 80% 10%;
+            grid-template-columns: 15% 70% 15%;
+        }
+        .Head{
+            background-color: cadetblue;
+            grid-column: 1/4;
+            grid-row: 1/2;
+        }
+        .Left Menu{
+            background-color: bisque;
+            grid-column: 1/2;
+            grid-row: 2/3;
+        }
+        .Main{
+            background-color: aquamarine;
+            grid-column: 2/3;
+            grid-row: 2/3;
+
+        }
+        .Right Menu{
+            background-color: bisque;
+            grid-column: 3/4;
+            grid-row: 2/3;
+        }
+        .Footer{
+            background-color: burlywood;
+            grid-column: 1/4;
+            grid-row: 3/4;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="Head">Head</div>
+        <div class="Left Menu">Left Menu</div>
+        <div class="Main">Main</div>
+        <div class="Right Menu">Right Menu</div>
+        <div class="Footer">Footer</div>
+
+    </div>
+</body>
+</html>

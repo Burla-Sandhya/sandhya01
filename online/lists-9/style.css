@@ -1,0 +1,22 @@
+ol,ul{
+    background-color: chocolate;
+    border: 1px solid black;
+    width:20%;
+    display: inline-block;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+li{
+    background-color: darkcyan;
+    border: 1px solid black;
+    width: 50%;
+    padding: 10px;
+    margin:20px;
+    border-radius: 15px;
+    color:navy;
+}
+
+li:hover{
+    background-color: bisque;
+}
